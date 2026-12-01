@@ -6,6 +6,8 @@
 
 ---
 
+![Sitr prototype: live people counting with faces blurred](demo.png)
+
 ## 📌 Project Overview
 
 **Smart People Counting System** is an academic project designed to detect, track, and count people entering and leaving a store.
