@@ -1,6 +1,8 @@
 # 👥 Smart People Counting System Using Computer Vision and SQL
 
-> **Academic Project — Computer Vision + SQL**
+> **Author:** Zohoor Awaji, who designed and built the code end to end.
+>
+> **Status:** This repository began as an academic course project. It is now the working prototype behind **Sitr**, a privacy-first video analytics startup I am developing. The system stores no images or faces, only temporary tracking IDs and timestamps.
 
 ---
 
@@ -546,17 +548,17 @@ Possible future improvements include:
 
 ---
 
-## 👥 Project Team
+## 👩‍💻 Author
 
-This is a collaborative academic project.
-
-### Main Areas
+**Zohoor Awaji** designed and built this project end to end:
 
 - Computer Vision
 - Python Development
 - SQL Database
 - Data Analysis
 - Project Presentation
+
+The project was first submitted as an academic course project.
 
 ---
 
